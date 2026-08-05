@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Dental - Premium Clinic Demo",
+  "description": "A high-ticket, premium dental clinic website demo featuring appointment booking, WhatsApp integration, and conversion-optimized design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
